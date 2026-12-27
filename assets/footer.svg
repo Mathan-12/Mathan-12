@@ -1,0 +1,37 @@
+<svg width="100%" viewBox="0 0 1200 110" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated decorative footer wave">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.65"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="110" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <path d="M 0 55 C 150 20, 300 90, 450 55 C 600 20, 750 90, 900 55 C 1050 20, 1200 90, 1350 55 L 1350 110 L 0 110 Z" fill="url(#waveGrad1)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="
+          M 0 55 C 150 20, 300 90, 450 55 C 600 20, 750 90, 900 55 C 1050 20, 1200 90, 1350 55 L 1350 110 L 0 110 Z;
+          M 0 60 C 150 90, 300 20, 450 60 C 600 90, 750 20, 900 60 C 1050 90, 1200 20, 1350 60 L 1350 110 L 0 110 Z;
+          M 0 55 C 150 20, 300 90, 450 55 C 600 20, 750 90, 900 55 C 1050 20, 1200 90, 1350 55 L 1350 110 L 0 110 Z
+        "/>
+    </path>
+
+    <path d="M 0 68 C 180 95, 360 32, 540 68 C 720 95, 900 32, 1080 68 C 1140 80, 1180 72, 1200 68 L 1200 110 L 0 110 Z" fill="url(#waveGrad2)">
+      <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+        values="
+          M 0 68 C 180 95, 360 32, 540 68 C 720 95, 900 32, 1080 68 C 1140 80, 1180 72, 1200 68 L 1200 110 L 0 110 Z;
+          M 0 58 C 180 30, 360 92, 540 58 C 720 30, 900 92, 1080 58 C 1140 48, 1180 54, 1200 58 L 1200 110 L 0 110 Z;
+          M 0 68 C 180 95, 360 32, 540 68 C 720 95, 900 32, 1080 68 C 1140 80, 1180 72, 1200 68 L 1200 110 L 0 110 Z
+        "/>
+    </path>
+  </g>
+</svg>
