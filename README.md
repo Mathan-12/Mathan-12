@@ -9,7 +9,7 @@
   <a href="https://github.com/Mathan-12">
     <img src="https://img.shields.io/badge/GitHub-Mathan--12-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
   </a>
-  <a href="https://madan-m-portfolio.netlify.com">
+  <a href="https://mmathanportfolio.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-Live_Site-0EA5E9?style=for-the-badge&logo=netlify&logoColor=white" alt="Responsive React Portfolio" />
   </a>
   <img src="https://img.shields.io/badge/Location-Bengaluru%2C_India-6366F1?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location: Bengaluru, India" />
@@ -23,12 +23,12 @@
 
 ## 👨‍💻 About Me
 
-I'm **Mathan M.**, a **2026 Computer Science and Engineering** graduate from **NSCET**, based in **Bengaluru, India**. I aspire to become a **Software Developer** and am passionate about **Full Stack Development**, building real-world applications, and exploring **AI** and **Cloud** technologies.
+I'm **Mathan M.**, a **2026 Computer Science and Engineering** graduate from **NSCET**, originally from **Theni, Tamil Nadu**, and currently based in **Bengaluru, India**. I aspire to become a **Software Developer** and am passionate about **Full Stack Development**, building real-world applications, and exploring **AI** and **Cloud** technologies.
 
 - 🎓 **Degree:** B.E. in Computer Science and Engineering — **NSCET** (Class of **2026**)
-- 📍 **Location:** Bengaluru, India
+- 📍 **Location:** Bengaluru, India (Native: Theni, Tamil Nadu)
 - 🎯 **Career Goal:** Become a skilled **Software Developer / Full Stack Developer** and build real-world software products
-- 🌱 **Current Focus:** Expanding full-stack engineering skills with the **MERN Stack**, strengthening **DSA**, and exploring **AI/ML, LLM APIs, RAG, Cloud & AWS**
+- 🌱 **Current Focus:** Building full-stack applications with the **MERN Stack**, strengthening **DSA**, learning **TypeScript & PostgreSQL**, and exploring **AI/ML, LLM APIs, RAG, Cloud & AWS**
 
 ---
 
@@ -41,6 +41,7 @@ I'm **Mathan M.**, a **2026 Computer Science and Engineering** graduate from **N
 | **Institution** | NSCET |
 | **Graduation Year** | 2026 |
 | **Location** | Bengaluru, India |
+| **Native** | Theni, Tamil Nadu |
 | **Career Goal** | Software Developer / Full Stack Developer building real-world software products |
 
 ---
@@ -54,7 +55,8 @@ Skills are separated into technologies I currently work with and technologies I 
 #### Programming Languages
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript_%28Basic%29-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript (Basic)" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 </p>
 
 #### Frontend Development
@@ -63,23 +65,7 @@ Skills are separated into technologies I currently work with and technologies I 
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
-
-#### Tools & Version Control
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
-
----
-
-### 📚 Currently Learning
-
-#### Frontend & Full Stack
-<p>
   <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React.js" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/MERN_Stack-0F172A?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MERN Stack" />
 </p>
 
 #### Backend Development
@@ -92,6 +78,21 @@ Skills are separated into technologies I currently work with and technologies I 
 <p>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+</p>
+
+#### Tools & Version Control
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+---
+
+### 📚 Currently Learning
+
+#### Languages & Databases
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
 
@@ -135,9 +136,9 @@ Skills are separated into technologies I currently work with and technologies I 
   <tr>
     <td width="100%" valign="top">
       <h3>3. Responsive React Portfolio</h3>
-      <p>A responsive portfolio built with React (hosted on Netlify).</p>
+      <p>A responsive portfolio built with React and deployed live on Netlify.</p>
       <p>
-        <a href="https://madan-m-portfolio.netlify.com">
+        <a href="https://mmathanportfolio.netlify.app/">
           <img src="https://img.shields.io/badge/Live_Portfolio-0EA5E9?style=for-the-badge&logo=netlify&logoColor=white" alt="Open Responsive React Portfolio" />
         </a>
       </p>
@@ -187,7 +188,7 @@ Skills are separated into technologies I currently work with and technologies I 
   <a href="https://github.com/Mathan-12">
     <img src="https://img.shields.io/badge/GitHub-Mathan--12-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://madan-m-portfolio.netlify.com">
+  <a href="https://mmathanportfolio.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-Responsive_React_Portfolio-0EA5E9?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
   </a>
 
