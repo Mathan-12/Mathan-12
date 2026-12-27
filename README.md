@@ -3,7 +3,12 @@
   <!-- Animated Hero Banner -->
   <img src="./assets/header.svg" alt="Mathan M. — Aspiring Software Developer" width="100%" />
 
-  <br /><br />
+  <br />
+
+  <!-- Animated Typing Intro -->
+  <img src="./assets/typing.svg" alt="Hi, I am Mathan • Computer Science Graduate • Software Developer • MERN Stack Developer • Full Stack Developer" width="100%" />
+
+  <br />
 
   <!-- Quick Profile Badges -->
   <a href="https://github.com/Mathan-12">
